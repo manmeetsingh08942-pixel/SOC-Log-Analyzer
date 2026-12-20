@@ -1,0 +1,32 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and user data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated files
+logs/*
+reports/*
+dist/
+client/dist/
+client/node_modules/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
